@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Our Loss Went Down. Our Agent Got No Better."
+title: "Fine-Tuning Small Models: Our Loss Went Down, Our Agent Got No Better"
 description: "We fine-tuned small models for an AI pentest agent four times. The training numbers improved every time. The number of tasks solved did not clearly improve once."
 date: 2026-12-31
-tags: [ai, llm, fine-tuning, security, autonomous penetration]
+tags: [ai, llm, fine-tuning, security, autonomous-pentesting]
 ---
 
 We run an LLM-driven pentest platform: a system of AI agents that does authorised security testing. A planner decides what to try, and workers run tools and record what they find. It works well with a large hosted model. We wanted a small model we could host ourselves to do the worker's job.
